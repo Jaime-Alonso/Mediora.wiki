@@ -1,4 +1,4 @@
-# Mediora Wiki
+# Mediora - .NET mediator library
 
 Welcome to the Mediora documentation hub.
 
